@@ -2,6 +2,8 @@
 
 ##Project Dependencies
 
+* https://github.com/jerabi/jerabi-ssdp.git
+
 ## Goals
 
 *  Put have an extendable framework to communicate with home IOT devices.
